@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — CourseHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Account and Shopping Developer: sign-in page -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">CourseHub</a>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="container">
+
+      <div class="signin">
+        <div class="signin__icon icon--lg" id="signin-lock-icon" aria-hidden="true"></div>
+        <h1 class="signin__title">Sign In</h1>
+        <p class="signin__subtitle">Enter your details to sign in and access your enrolled courses.</p>
+
+        <form id="signin-form" class="signin__form" novalidate>
+          <div class="signin__field">
+            <label for="signin-name" class="signin__label">Full Name</label>
+            <input
+              type="text"
+              id="signin-name"
+              class="signin__input"
+              placeholder="e.g. Alex Johnson"
+              required
+              autocomplete="name"
+            />
+          </div>
+
+          <div class="signin__field">
+            <label for="signin-email" class="signin__label">Email Address</label>
+            <input
+              type="email"
+              id="signin-email"
+              class="signin__input"
+              placeholder="e.g. alex@example.com"
+              required
+              autocomplete="email"
+            />
+          </div>
+
+          <div class="signin__field">
+            <label for="signin-password" class="signin__label">Password</label>
+            <input
+              type="password"
+              id="signin-password"
+              class="signin__input"
+              placeholder="••••••••"
+              required
+              autocomplete="current-password"
+            />
+          </div>
+
+          <p class="signin__error" id="signin-error" role="alert"></p>
+
+          <button type="submit" class="btn signin__btn">Sign In</button>
+        </form>
+
+        <p class="signin__footer-text">
+          Want to explore courses first? <a href="index.html" class="signin__link">Back to Home</a>
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="navbar__logo footer__logo">CourseHub</div>
+          <p class="footer__brand-desc">
+            Your one-stop destination for high-quality online courses.
+            Learn from industry experts and advance your career.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="signin.html">Sign In</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Support</h3>
+          <ul class="footer__list">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__heading">Legal</h3>
+          <ul class="footer__list">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+            </a>
+            <a href="#" aria-label="X (Twitter)">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5 1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5m1.39 9.74v-8.37H5.07v8.37h2.78z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        &copy; 2026 CourseHub. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="cart-profile.js"></script>
+</body>
+</html>
