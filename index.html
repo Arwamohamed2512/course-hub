@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CourseHub — Online Courses</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Frontend Developer: main page and navigation -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">CourseHub</a>
+
+      <!-- Hamburger (mobile) -->
+      <button class="navbar__hamburger" id="hamburger-btn" aria-label="Toggle navigation menu">
+      </button>
+
+      <!-- Collapsible menu -->
+      <div class="navbar__menu" id="navbar-menu">
+        <nav class="navbar__links" aria-label="Main navigation">
+          <a href="index.html" class="active">Home</a>
+        </nav>
+
+        <div class="navbar__search">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search courses…"
+            aria-label="Search courses"
+          />
+        </div>
+
+        <div class="navbar__icons">
+          <a href="cart.html" class="navbar__icon-btn" aria-label="Shopping cart">
+            <span id="nav-cart-icon"></span>
+            <span class="navbar__badge" id="cart-badge"></span>
+          </a>
+          <a href="profile.html" class="navbar__icon-btn" aria-label="Profile">
+            <span id="nav-profile-icon"></span>
+          </a>
+          <span class="navbar__user-name is-hidden" id="navbar-user"></span>
+          <button type="button" class="navbar__signout is-hidden" id="signout-btn">Sign Out</button>
+          <a href="signin.html" class="btn btn--sm" id="signin-link">Sign In</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== Hero ========== -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero__welcome" id="hero-welcome">Welcome to <strong>CourseHub</strong> 👋</p>
+        <h1 class="hero__title">Learn Without Limits</h1>
+        <p class="hero__tagline">Build real-world skills with expert-led courses — at your own pace.</p>
+        <a href="#courses" class="btn">Browse Courses</a>
+      </div>
+    </section>
+
+    <!-- ========== Courses Grid (static) ========== -->
+    <section class="courses-section" id="courses">
+      <div class="container">
+        <h2 class="courses-section__title">All Courses</h2>
+
+        <div id="course-grid">
+          <article class="course-card" data-id="1" data-name="HTML &amp; CSS Fundamentals" data-instructor="Sarah Mitchell" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQERRCBZqRZfmHqTuruHil0qvaO73Pf9Sv3XyNoGvhiNQ&s=10" data-duration="4 weeks" data-price="29.99">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQERRCBZqRZfmHqTuruHil0qvaO73Pf9Sv3XyNoGvhiNQ&s=10" alt="HTML &amp; CSS Fundamentals thumbnail" class="course-card__img" loading="lazy" />
+            <div class="course-card__body">
+              <h3 class="course-card__name">HTML &amp; CSS Fundamentals</h3>
+              <p class="course-card__meta meta-icon"><span data-icon="person"></span> <span>Sarah Mitchell</span></p>
+              <p class="course-card__meta meta-icon"><span data-icon="clock"></span> <span>4 weeks</span></p>
+              <p class="course-card__price">$29.99</p>
+              <div class="course-card__actions">
+                <button type="button" class="btn" data-action="add-to-cart" data-id="1" aria-label="Add HTML &amp; CSS Fundamentals to cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-id="2" data-name="JavaScript Essentials" data-instructor="James Carter" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyC1LazfpPsDecwFwxiBe_L61Wmq8jWBBgL5Y2CI0wTQ&s=10" data-duration="6 weeks" data-price="49.99">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyC1LazfpPsDecwFwxiBe_L61Wmq8jWBBgL5Y2CI0wTQ&s=10" alt="JavaScript Essentials thumbnail" class="course-card__img" loading="lazy" />
+            <div class="course-card__body">
+              <h3 class="course-card__name">JavaScript Essentials</h3>
+              <p class="course-card__meta meta-icon"><span data-icon="person"></span> <span>James Carter</span></p>
+              <p class="course-card__meta meta-icon"><span data-icon="clock"></span> <span>6 weeks</span></p>
+              <p class="course-card__price">$49.99</p>
+              <div class="course-card__actions">
+                <button type="button" class="btn" data-action="add-to-cart" data-id="2" aria-label="Add JavaScript Essentials to cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-id="3" data-name="Python for Beginners" data-instructor="Maria Lopez" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRuWsL0drter9SQsQPjISoMbtg4e3Ki2S4tqxXhUXh4g&s=10" data-duration="5 weeks" data-price="39.99">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRuWsL0drter9SQsQPjISoMbtg4e3Ki2S4tqxXhUXh4g&s=10" alt="Python for Beginners thumbnail" class="course-card__img" loading="lazy" />
+            <div class="course-card__body">
+              <h3 class="course-card__name">Python for Beginners</h3>
+              <p class="course-card__meta meta-icon"><span data-icon="person"></span> <span>Maria Lopez</span></p>
+              <p class="course-card__meta meta-icon"><span data-icon="clock"></span> <span>5 weeks</span></p>
+              <p class="course-card__price">$39.99</p>
+              <div class="course-card__actions">
+                <button type="button" class="btn" data-action="add-to-cart" data-id="3" aria-label="Add Python for Beginners to cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-id="4" data-name="Data Science with R" data-instructor="David Kim" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfYKp39i4k0uO-YVN7Isc--htZZ3eVWFrVPO0FoEn5Vw&s=10" data-duration="8 weeks" data-price="79.99">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfYKp39i4k0uO-YVN7Isc--htZZ3eVWFrVPO0FoEn5Vw&s=10" alt="Data Science with R thumbnail" class="course-card__img" loading="lazy" />
+            <div class="course-card__body">
+              <h3 class="course-card__name">Data Science with R</h3>
+              <p class="course-card__meta meta-icon"><span data-icon="person"></span> <span>David Kim</span></p>
+              <p class="course-card__meta meta-icon"><span data-icon="clock"></span> <span>8 weeks</span></p>
+              <p class="course-card__price">$79.99</p>
+              <div class="course-card__actions">
+                <button type="button" class="btn" data-action="add-to-cart" data-id="4" aria-label="Add Data Science with R to cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-id="5" data-name="UI/UX Design Principles" data-instructor="Emily Chen" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTx9xvC4Sy-9_8QeyD61corI9IR9RiNo1E2H3SovFaQQ&s=10" data-duration="3 weeks" data-price="24.99">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTx9xvC4Sy-9_8QeyD61corI9IR9RiNo1E2H3SovFaQQ&s=10" alt="UI/UX Design Principles thumbnail" class="course-card__img" loading="lazy" />
+            <div class="course-card__body">
+              <h3 class="course-card__name">UI/UX Design Principles</h3>
+              <p class="course-card__meta meta-icon"><span data-icon="person"></span> <span>Emily Chen</span></p>
+              <p class="course-card__meta meta-icon"><span data-icon="clock"></span> <span>3 weeks</span></p>
+              <p class="course-card__price">$24.99</p>
+              <div class="course-card__actions">
+                <button type="button" class="btn" data-action="add-to-cart" data-id="5" aria-label="Add UI/UX Design Principles to cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-id="6" data-name="React &amp; Modern Frontend" data-instructor="Michael Brown" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfDfsdAZXSMbowQETI4TkF63lBGpwA52I-uLUn6VxGZA&s=10" data-duration="7 weeks" data-price="59.99">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfDfsdAZXSMbowQETI4TkF63lBGpwA52I-uLUn6VxGZA&s=10" alt="React &amp; Modern Frontend thumbnail" class="course-card__img" loading="lazy" />
+            <div class="course-card__body">
+              <h3 class="course-card__name">React &amp; Modern Frontend</h3>
+              <p class="course-card__meta meta-icon"><span data-icon="person"></span> <span>Michael Brown</span></p>
+              <p class="course-card__meta meta-icon"><span data-icon="clock"></span> <span>7 weeks</span></p>
+              <p class="course-card__price">$59.99</p>
+              <div class="course-card__actions">
+                <button type="button" class="btn" data-action="add-to-cart" data-id="6" aria-label="Add React &amp; Modern Frontend to cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-id="7" data-name="Node.js Backend Development" data-instructor="Olivia Taylor" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSpAC9VN2-OOwPxa5rFOgg7lJC4s0d_BcNsxpxixX8SQ&s=10" data-duration="6 weeks" data-price="54.99">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSpAC9VN2-OOwPxa5rFOgg7lJC4s0d_BcNsxpxixX8SQ&s=10" alt="Node.js Backend Development thumbnail" class="course-card__img" loading="lazy" />
+            <div class="course-card__body">
+              <h3 class="course-card__name">Node.js Backend Development</h3>
+              <p class="course-card__meta meta-icon"><span data-icon="person"></span> <span>Olivia Taylor</span></p>
+              <p class="course-card__meta meta-icon"><span data-icon="clock"></span> <span>6 weeks</span></p>
+              <p class="course-card__price">$54.99</p>
+              <div class="course-card__actions">
+                <button type="button" class="btn" data-action="add-to-cart" data-id="7" aria-label="Add Node.js Backend Development to cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-id="8" data-name="Machine Learning Fundamentals" data-instructor="Daniel Park" data-image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVm9EPG_A8TKTvIm6UmkjfypN4XjN6nuUTe_jbkHwupw&s=10" data-duration="10 weeks" data-price="89.99">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVm9EPG_A8TKTvIm6UmkjfypN4XjN6nuUTe_jbkHwupw&s=10" alt="Machine Learning Fundamentals thumbnail" class="course-card__img" loading="lazy" />
+            <div class="course-card__body">
+              <h3 class="course-card__name">Machine Learning Fundamentals</h3>
+              <p class="course-card__meta meta-icon"><span data-icon="person"></span> <span>Daniel Park</span></p>
+              <p class="course-card__meta meta-icon"><span data-icon="clock"></span> <span>10 weeks</span></p>
+              <p class="course-card__price">$89.99</p>
+              <div class="course-card__actions">
+                <button type="button" class="btn" data-action="add-to-cart" data-id="8" aria-label="Add Machine Learning Fundamentals to cart">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="no-results is-hidden" id="no-results">No courses found.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand -->
+        <div>
+          <div class="navbar__logo footer__logo">CourseHub</div>
+          <p class="footer__brand-desc">
+            Your one-stop destination for high-quality online courses.
+            Learn from industry experts and advance your career.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="footer__heading">Quick Links</h3>
+          <ul class="footer__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="signin.html">Sign In</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div>
+          <h3 class="footer__heading">Support</h3>
+          <ul class="footer__list">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal + Social -->
+        <div>
+          <h3 class="footer__heading">Legal</h3>
+          <ul class="footer__list">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+            </a>
+            <a href="#" aria-label="X (Twitter)">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5 1.5 1.5 0 0 0-1.5 1.5 1.5 1.5 0 0 0 1.5 1.5m1.39 9.74v-8.37H5.07v8.37h2.78z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        &copy; 2026 CourseHub. All rights reserved. Made together by two student developers.
+      </div>
+    </div>
+  </footer>
+
+  <script src="home.js"></script>
+</body>
+</html>
